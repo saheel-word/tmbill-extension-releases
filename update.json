@@ -1,8 +1,9 @@
 {
-  "version": "5.27.1",
-  "sha256": "a9fec69c68ed3555878a56a5ebe35942b2eeb4c79156501c3974da0d32843674",
-  "signature": "iESM6TFluYB37RaZsy8LmKO8Wq7D8VYAhfGTag4bwBaHQ2/EviSTSd8BBDYkj88VvAnFiZglBrauljctmVctRw==",
+  "version": "5.31.0",
+  "sha256": "f99364d32905f87282b12eac0f97c8522e2e807531ab7c6b0863b69db94292ce",
+  "signature": "9igz0MH2qImxPCvLt5il2LolH5fZIvCMp4dHapWkyAUCaCEiP2q3clfHbSnqh46ebw8MMkxNQ0UARI+F8u7uAw==",
   "notes": [
-    "Fixed: Create User panel (and standalone panel in general) was failing extra-user creation with HTTP 422 'phone field is required' because no mobile number is collected when picking an existing outlet. Now falls back to a phone already on file for that outlet, or you can type one in the new optional Phone field."
+    "Puri product ki UI ab Nested Modifiers extension ke exact colors me - Dark Green #1D4A35, Lime #8DC231, Charcoal #202428, Light Gray #E5E7EB, Light Green #F1F8EA. Onboarding, standalone panels, aur Modifier Suite sab ek hi palette me.",
+    "Koi layout/structure change nahi - sirf colors/branding retint hui hai, sab functionality same hai."
   ]
 }
