@@ -1,9 +1,6 @@
 {
-  "version": "5.32.0",
-  "sha256": "e3358125b20e2019b273017242e83148a37d9339722d037635b918fed0359fc6",
-  "signature": "QMmkPPQ8cgESMGVW9XYTr8DRVJMN3GV01kOGaI/KjTRoqTA5URuHnb8cKGed84/6Syls/xiX4BysXdZknUqfzQ==",
-  "notes": [
-    "Aur speed: Modifier Suite open karne par xlsx/modsuite/nested-modifiers teeno files ab ek saath load hoti hain (pehle ek-ek karke, jisme xlsx ki 864KB file bhi wait karni padti thi chahe use na ho). Network down hone par ab 2 baar fir se try karta hai khud, aur clear message deta hai agar sach me net nahi hai. Full Setup list expand karne par bottom bar ab content ko cover nahi karta - height sahi se adjust hoti hai. Compact top-bar mode se wapas Sidebar mode me jaane ka button ab dikhta hai (pehle sirf Settings ke andar dropdown se hota tha).",
-    "Koi naya feature nahi - sirf fixes: loading speed, network retry, layout overlap bug, aur sidebar-switch-back button."
-  ]
+  "version": "5.35.1",
+  "sha256": "09063635f10d42d2079b91a545ab21ba37d8dbcb51c53b654994411b8959951c",
+  "signature": "xVb6WNJWRpZa31wYFqbj3TYKVPnKGZXEdxUqmXgdKxR3auLmLKG87FzEwKuUb+VX65IrUn55AHz7KOXm+qR/sw==",
+  "notes": []
 }
