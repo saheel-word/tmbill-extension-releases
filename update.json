@@ -1,10 +1,10 @@
 {
-  "version": "5.37.0",
-  "sha256": "d80b5a989496c91dbef559df55cb8ef40be5f3972ccc656249f56c45ed917d93",
-  "signature": "UBpHLBjQdkCQP/0us0ApYcjLCG2mRT9IY3GjBxXNMREXBcTHjXankh37SpPa5H/4PZNZef8rL87lWHc4rHxtZQ==",
+  "version": "5.37.1",
+  "sha256": "2c57e801217201e0a54a02e0bce33567279151e540252b560751bfcb1a16fbe5",
+  "signature": "NiZ3fGumLn6KUB5ISiJhddYwUX8kUKfZHWEW8v/9yV4E/d2sG5O7dkc/fJygeQxBJRH1Bs3zL2O4RtWHHZBrOw==",
   "notes": [
-    "EOD Summary ab extension ke Query Log me automatically onboarding data se judta hai",
-    "Setup Guide / Sheet URL / Column mapping / Settings ek collapsed group me",
-    "Pending reminders collapsible + quick Reschedule button"
+    "Onboarding ke status popup ab sirf zaroori updates par khulta hai, har chhoti progress line par nahi",
+    "WhatsApp + Slack ke 2 alag 'Yes, open...' clicks ab ek combined confirm me",
+    "POC contact number missing hone par ab Settings jaye bina, wahi se number daal kar aage badh sakte hain"
   ]
 }
