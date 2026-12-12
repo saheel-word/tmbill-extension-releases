@@ -1,6 +1,10 @@
 {
-  "version": "5.36.0",
-  "sha256": "0ca8e266a05c57cab8c0e16aa325df859174621eb56df486e902578d4f41734b",
-  "signature": "RSv0u5UR5o2tD8QdGoZYyAxXO4+JTJbrApAXVjVxPo1rbnKbv1Gko5SF2UilObKHS83Tuxx0v2f6ZdMXoZTlkw==",
-  "notes": []
+  "version": "5.37.0",
+  "sha256": "d80b5a989496c91dbef559df55cb8ef40be5f3972ccc656249f56c45ed917d93",
+  "signature": "UBpHLBjQdkCQP/0us0ApYcjLCG2mRT9IY3GjBxXNMREXBcTHjXankh37SpPa5H/4PZNZef8rL87lWHc4rHxtZQ==",
+  "notes": [
+    "EOD Summary ab extension ke Query Log me automatically onboarding data se judta hai",
+    "Setup Guide / Sheet URL / Column mapping / Settings ek collapsed group me",
+    "Pending reminders collapsible + quick Reschedule button"
+  ]
 }
