@@ -1,10 +1,8 @@
 {
-  "version": "5.37.1",
-  "sha256": "2c57e801217201e0a54a02e0bce33567279151e540252b560751bfcb1a16fbe5",
-  "signature": "NiZ3fGumLn6KUB5ISiJhddYwUX8kUKfZHWEW8v/9yV4E/d2sG5O7dkc/fJygeQxBJRH1Bs3zL2O4RtWHHZBrOw==",
+  "version": "5.40.0",
+  "sha256": "048648a63524b022945e2907bbfe18d6ee9902181759257dee255ec8c1adcfd0",
+  "signature": "B3QGHJnHRhiNlCQ/XHKLL3TTcBwOPOx3T1vlOAWmwIPaYoSZAaJ09EKHxgGldp/DSKZQ2jirTXqEnRR4ZWG9fw==",
   "notes": [
-    "Onboarding ke status popup ab sirf zaroori updates par khulta hai, har chhoti progress line par nahi",
-    "WhatsApp + Slack ke 2 alag 'Yes, open...' clicks ab ek combined confirm me",
-    "POC contact number missing hone par ab Settings jaye bina, wahi se number daal kar aage badh sakte hain"
+    "Query Log me Query Description box ke liye Excel-jaisa autocomplete add kiya (type karte hi matching suggestion dropdown me aata hai, Tab/Enter se complete). Saved descriptions ko '📌 Save as quick phrase' se permanently pin bhi kar sakte ho, taaki wo list se kabhi auto-delete na ho."
   ]
 }
