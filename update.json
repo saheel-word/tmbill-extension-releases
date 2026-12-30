@@ -1,8 +1,8 @@
 {
-  "version": "5.40.0",
-  "sha256": "048648a63524b022945e2907bbfe18d6ee9902181759257dee255ec8c1adcfd0",
-  "signature": "B3QGHJnHRhiNlCQ/XHKLL3TTcBwOPOx3T1vlOAWmwIPaYoSZAaJ09EKHxgGldp/DSKZQ2jirTXqEnRR4ZWG9fw==",
+  "version": "5.43.0",
+  "sha256": "14dd43468194a52c5fd7d0564795aca230662fb6337bef79bf5dc78ea76e9ce8",
+  "signature": "Bnp+v6b3jwpabpJ7zPFWmBJ3BU/BJnV07nZTaUmJCvqPNnavWBAFpYtOn+Sta3v8gsig/7AOlRlyXekYG1vfjg==",
   "notes": [
-    "Query Log me Query Description box ke liye Excel-jaisa autocomplete add kiya (type karte hi matching suggestion dropdown me aata hai, Tab/Enter se complete). Saved descriptions ko '📌 Save as quick phrase' se permanently pin bhi kar sakte ho, taaki wo list se kabhi auto-delete na ho."
+    "Fixed a real bug: user-creation requests (owner/manager + extra POS/Captain/KDS/OrderHub users) were missing the access_levels field entirely, and several other fields TMBill's backend expects (city, line_1, line_2, sub_locality, access_code, mac_address, cluster_id, etc). This caused some created users to have incomplete/missing permissions. Payload shapes now match a real captured backoffice request exactly."
   ]
 }
